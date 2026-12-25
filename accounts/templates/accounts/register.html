@@ -1,0 +1,46 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Mind Fuel</title>
+  <link rel="stylesheet" href="https://googleapis.com">
+  <link rel="stylesheet" href="{% static 'accounts/style.css' %}">
+</head>
+<body data-page="register">
+  <main id="app">
+    <form method="POST" class="narrow">
+      {% csrf_token %}
+      <h1 class="logo">🧠 MIND FUEL</h1>
+      <div class="field">
+        <input name="username" type="text" placeholder="USERNAME" aria-label="USERNAME" required>
+      </div>
+      <div class="field">
+        <input name="name" type="text" placeholder="FULL NAME" aria-label="FULL NAME" required>
+      </div>
+      <div class="field">
+        <input name="email" type="email" placeholder="EMAIL" aria-label="EMAIL" required>
+      </div>
+      <div class="field">
+        <input name="password" type="password" placeholder="PASSWORD" aria-label="PASSWORD" required>
+        <button type="button" class="icon" data-act="eye" aria-label="Show password">&#xe6bd;</button>
+      </div>
+      <div class="field">
+        <input name="confirm" type="password" placeholder="CONFIRM PASSWORD" aria-label="CONFIRM PASSWORD" required>
+        <button type="button" class="icon" data-act="eye" aria-label="Show password">&#xe6bd;</button>
+      </div>
+      <div class="row">
+        <a class="btn" href="{% url 'login' %}">BACK</a>
+        <button type="submit" class="btn">SAVE</button>
+      </div>
+    </form>
+  </main>
+
+  <p id="toast" role="status" class="{% for m in messages %}{{ m.tags }}{% endfor %}">
+    {% for m in messages %}{{ m }}{% endfor %}
+  </p>
+
+  <script src="{% static 'accounts/script.js' %}"></script>
+</body>
+</html>

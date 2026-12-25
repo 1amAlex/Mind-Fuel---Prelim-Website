@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Mind Fuel</title>
+  <link rel="stylesheet" href="https://googleapis.com">
+  <link rel="stylesheet" href="{% static 'accounts/style.css' %}">
+</head>
+<body data-page="home">
+  <button id="menu" aria-label="Menu" aria-controls="nav"><i></i><i></i><i></i></button>
+  <nav id="nav">
+    <a class="on" href="{% url 'home' %}"><span class="icon">&#xe318;</span>HOME</a>
+  </nav>
+  <main id="app">
+    <div class="reader center">
+      <h1 class="logo">🧠 MIND FUEL</h1>
+      <p>Welcome, <strong>{{ request.user.username }}</strong>!</p>
+      <form method="POST" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit" class="btn wide">LOG OUT</button>
+      </form>
+    </div>
+  </main>
+  <p id="toast" role="status"></p>
+  <script src="{% static 'accounts/script.js' %}"></script>
+</body>
+</html>

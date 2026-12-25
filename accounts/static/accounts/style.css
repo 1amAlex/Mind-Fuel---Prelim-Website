@@ -1,0 +1,46 @@
+@font-face{font-family:MI;src:url(data:font/otf;base64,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)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#6b91d6;color:#111;font:600 15px/1.5 Lexend,"Segoe UI",sans-serif;color-scheme:light}
+main{max-width:1200px;margin:auto;padding:80px 32px 80px}
+nav{position:fixed;inset:0 auto 0 0;width:230px;display:flex;flex-direction:column;gap:6px;padding:80px 20px;background:#f4f3f6;z-index:2;transition:transform .2s}
+nav[hidden],#menu[hidden]{display:none}
+nav a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;color:#777;text-decoration:none}
+nav a:hover,nav a.on{background:#fff;color:#000}
+#menu{position:fixed;top:18px;left:20px;z-index:4;width:44px;height:44px;padding:11px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:0;border-radius:8px;cursor:pointer}
+#menu i{height:3px;background:#000;border-radius:2px}
+body:has(#nav):not(.closed) main{margin-left:230px;max-width:none}
+body.closed nav{transform:translateX(-100%);visibility:hidden}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:990px;margin:8vh auto 0}
+.topics a{min-height:160px;display:flex;align-items:flex-end;font-size:23px;font-weight:700}
+.topics a:hover{transform:translateY(-4px);background:#f4f3f6}
+.icon{font:28px/1 MI;background:none;border:0;cursor:pointer;color:inherit}
+.logo{color:#fff;text-align:center;letter-spacing:.08em;font-size:34px;margin:0 0 32px}
+h2{margin:24px 0 10px;font-size:22px}
+.narrow{max-width:420px;margin:10vh auto 0;display:grid;gap:16px}
+.hello{color:#fff;font-size:22px;margin:0}
+.center{text-align:center}
+.field{display:flex;align-items:center;background:#fff;border-radius:99px;padding:0 14px 0 24px}
+input{flex:1;min-width:0;border:0;outline:0;background:none;font:inherit;padding:14px 0}
+.field:focus-within,a:focus-visible,button:focus-visible{outline:3px solid #14213d}
+.row{display:flex;gap:14px;align-items:center;justify-content:space-between}
+.row>*{flex:1;text-align:center}
+.btn{font:inherit;color:#111;background:#fff;border:0;border-radius:99px;padding:14px 28px;text-align:center;text-decoration:none;cursor:pointer}
+.btn:hover{background:#e0e0e0}
+.link{color:#111;text-decoration:none}
+.wide{display:block;width:100%;margin:14px 0}
+.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 4px 10px #0002;color:inherit;text-decoration:none;text-align:left}
+.shelf{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+blockquote{margin:0;height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:18px;font:400 15px/1.6 "Noto Serif",serif}
+cite{font-size:13px}
+.reader{max-width:600px;margin:auto}
+.reader blockquote{font-size:22px}
+.fav{display:flex;justify-content:space-between;gap:16px;margin-bottom:14px}
+.trash{color:#f44336;align-self:start}
+.person{display:flex;gap:18px;align-items:center;overflow-wrap:anywhere}
+.person h2{margin:0 0 6px}
+.avatar{background:#000;color:#fff;border-radius:50%;padding:18px;cursor:default}
+#toast{display:none;position:fixed;inset:auto 16px 16px;margin:0;background:#f8514f;color:#fff;padding:14px 20px;border-radius:8px;z-index:3}
+#toast.error,#toast.success,#toast.ok{display:block}
+#toast.success,#toast.ok{background:#4caf50}
+@media(max-width:1000px){.shelf{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){body:has(#nav) main{margin-left:auto!important}.topics{grid-template-columns:1fr}}
