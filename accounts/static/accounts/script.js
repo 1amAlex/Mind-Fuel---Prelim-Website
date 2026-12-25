@@ -23,13 +23,14 @@ if (menu) {
 }
 
 const toast = $("#toast");
-if (toast) {
-  toast.textContent = toast.textContent.trim();
-  if (toast.textContent) {
-    if (toast.classList.contains("success")) toast.classList.add("ok");
-    setTimeout(() => { toast.textContent = ""; }, 3000);
-  }
+if (toast && toast.textContent.trim()) {
+  if (toast.classList.contains("success")) toast.classList.add("ok");
+  setTimeout(() => {
+    toast.textContent = "";
+    toast.className = "";
+  }, 3000);
 }
+
 
 
 
